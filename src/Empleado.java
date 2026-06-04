@@ -34,7 +34,7 @@ public class Empleado {
                 + nombre
                 + " | "
                 + departamento
-                + " | $"
+                + " | "
                 + calcularSalario();
     }
 }

@@ -43,7 +43,7 @@ public class Docente extends Empleado {
                 + nombre
                 + " | Materias: "
                 + materiasImpartidas
-                + " | Salario: $"
+                + " | Salario: "
                 + calcularSalario();
     }
 }
